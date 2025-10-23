@@ -1,0 +1,57 @@
+# =========================
+# PCG Work Progress Tracker
+# =========================
+
+# ---- Secrets ----
+.env
+.env.*.local
+*.key
+*.pem
+command.txt
+# ---- Node Modules ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+package-lock.json
+
+# ---- Logs ----
+logs/
+*.log
+logs/*.log
+
+# ---- Build / Cache ----
+dist/
+build/
+.cache/
+.next/
+out/
+
+# ---- OS / Editor Files ----
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ---- Temporary Files ----
+temp/
+tmp/
+*.tmp
+
+# ---- VSCode / IDE ----
+.vscode/
+.idea/
+
+# ---- Backup / Archive ----
+*.zip
+*.rar
+*.7z
+
+# ---- Test / Coverage ----
+coverage/
+*.lcov
+
+# ---- Misc ----
+# ป้องกันการ push รูป/ไฟล์ใหญ่เกินไป
+*.bak
+*.old
